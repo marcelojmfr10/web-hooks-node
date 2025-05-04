@@ -13,7 +13,6 @@ export class GithubController {
     }
 
     webhookHandler = (req: Request, res: Response) => {
-        // csdfwea123cdknue
         const githubEvent = req.header('x-github-event') ?? 'unknow';
         // const signature = req.header('x-hub-signature-256') ?? 'unknow';
         const payload = req.body;
